@@ -38,14 +38,14 @@ I started trying to gather the data I need with SPARQL. I have used SPARQL on on
 
 ## 18-10-19
 
-- I added routes to my app with [Svelte routing](https://github.com/EmilTholin/svelte-routing)
-- I tried adding detail pages for each model but I don't know how to grab the data I need for the specific house I click on. I tried putting the model URI in the detailpage link to create unique links for each model, but an entire URI link inside a URL link is pretty dirty.
+I added routes to my app with [Svelte routing](https://github.com/EmilTholin/svelte-routing). This allows me to start working on the detail page component for the house models.
+I tried adding detail pages for each model but I don't know how to grab the data I need for the specific house I click on. I tried putting the model URI in the detailpage link to create unique links for each model, but an entire URI link inside a URL link is pretty dirty.
 
 # Week 2
 
 ## 28-10-19
 
-- I continued work on finding a way to make the detail pages work for each house model.
+I continued work on finding a way to make the detail pages work for each house model. I made it so each model links to the detail page and adds their unique part of the URI to the URL. This allows me to then retrieve the unique part of the URI on the detail page, to then put in a SPARQL query to fetch data about that one house model. When you navigate to the detail page of a house model, the 
 
 
 ## 29-10-19

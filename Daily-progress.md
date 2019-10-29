@@ -19,10 +19,10 @@ This day I spent a lot of time on concepting the project. I started the day by c
 
 ### Concept in short:
 
-Indonesian architecture throughout the years.
-A visualisation of Indonesia on which every prominent location is indicated with a certain architecture.
-You can navigate through the years and watch the architecture of every location change.
-You can get more information about a certain architecture by clicking on it.
+> Indonesian architecture throughout the years.
+> A visualisation of Indonesia on which every prominent location is indicated with a certain architecture.
+> You can navigate through the years and watch the architecture of every location change.
+> You can get more information about a certain architecture by clicking on it.
 
 You can find more about the concept in the concept page on this wiki.
 

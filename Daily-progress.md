@@ -36,3 +36,13 @@ You can get more information about a certain architecture by clicking on it.
 ## 18-10-19
 
 - I added routes to my app with [Svelte routing](https://github.com/EmilTholin/svelte-routing)
+- I tried adding detail pages for each model but I don't know how to grab the data I need for the specific house I click on. I tried putting the model URI in the detailpage link to create unique links for each model, but an entire URI link inside a URL link is pretty dirty.
+
+# Week 2
+
+## 28-10-19
+
+- I continued work on finding a way to make the detail pages work for each house model.
+
+
+## 29-10-19

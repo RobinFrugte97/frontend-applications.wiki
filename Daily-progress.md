@@ -3,33 +3,36 @@
 ## 15-10-19
 
 I chose to work with the framework Svelte. 
-- To get to know the framework I did the Svelte tutorial.
-- I cloned the Svelte template to a seperate repository to potentially further a Svelte boilerplate.
-- I played around with Svelte in a codesandbox environment.
-- I created this Github repository for the project itself.
-- I had to get used to the Github CLi again after not having used it for a while.
-- I am still getting used to coding in its entirety after not having coded for a while.
+To get to know the framework I did the Svelte tutorial. It is a step-by-step [tutorial](https://svelte.dev/tutorial/basics) going through most features Svelte has to offer. I learned about the way you can use components and how to use them in the .svelte files.
+
+I cloned the Svelte template to a seperate repository to potentially further a Svelte boilerplate. This gives a good basis to start working on the app. I plan on adding all sorts of scripts to the boilerplate in the future.
+Before I started working on my own project, I played around with some svelte code in a codesandbox. The tutorial introduced me to a couple different aforementioned features but I did not fully understand them yet. To start understanding them, I had to play around with some actual code.
+
+I created this Github repository for the project itself. Needless to say you can find all my code in this repository.
+
+I had to get used to the Github CLi again after not having used it for a while. Github still confuses me every now and then and I make some time costly mistakes.
+I am still getting used to coding in its entirety after not having coded for a while.
 
 ## 16-10-19 
 
-This day I spent a lot of time on concepting the project.
-- I started the day by chosing a certain subject to build the project around.
-- I had some difficulties coming up with a good concept that I was happy with.
+This day I spent a lot of time on concepting the project. I started the day by chosing a certain subject to build the project around. I had some difficulties coming up with a good concept that I was happy with. At first I wanted to do something with different kinds of weapons in asia. My second thought was to base the project around Japan, but I couldn't find any specific topics that had enough data or that interested me enough. In the end I came up with a concept that revolves around showing architectural models on a chart of Indonesia.
 
-Concept:
+###Concept in short:
+
 Indonesian architecture throughout the years.
 A visualisation of Indonesia on which every prominent location is indicated with a certain architecture.
 You can navigate through the years and watch the architecture of every location change.
 You can get more information about a certain architecture by clicking on it.
 
-- After I formulated the concept in a statisfying way, I pitched the concept to Cindy Zalm, the head of collectionmanagement of the museums.
-- I started trying to gather the data I need with SPARQL.
-- Ivo Zandhuis helped me formulate my query to get the data I needed.
+You can find more about the concept in the concept page on this wiki.
+
+After I formulated the concept in a statisfying way, I pitched the concept to Cindy Zalm, the head of collectionmanagement of the museums. She liked the idea of having an interactive map, so I continued with this concept.
+I started trying to gather the data I need with SPARQL. I have used SPARQL on one occasion before this class. That was around 1.5 years ago, so I did need a refresher. Luckily, Ivo Zandhuis gave us a lecture about SPARQL. I kind of have an idea of the data I want, but I have no idea what query to write to get it. I asked Ivo Zandhuis for help and he helped me formulate my query to get the data I needed.
 
 ## 17-10-19
 
 - I changed my SPARQL query to exactly get the data I want and to filter out some data I don't plan on using.
-- I spent some time trying to perfect my SPARQL query.
+
 - I implemented my SPARQL query in my code and I'm logging data in the browser.
 - I played around with my data and Svelte to render all pictures and titles in the browser.## 
 

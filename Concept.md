@@ -1,0 +1,1 @@
+My app is about the architecture of Indonesia. The idea is to show the architecture of each prominent 

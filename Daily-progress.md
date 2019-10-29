@@ -32,3 +32,7 @@ You can get more information about a certain architecture by clicking on it.
 - I spent some time trying to perfect my SPARQL query.
 - I implemented my SPARQL query in my code and I'm logging data in the browser.
 - I played around with my data and Svelte to render all pictures and titles in the browser.## 
+
+## 18-10-19
+
+- I added routes to my app with [Svelte routing](https://github.com/EmilTholin/svelte-routing)

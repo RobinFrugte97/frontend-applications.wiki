@@ -17,7 +17,7 @@ I am still getting used to coding in its entirety after not having coded for a w
 
 This day I spent a lot of time on concepting the project. I started the day by chosing a certain subject to build the project around. I had some difficulties coming up with a good concept that I was happy with. At first I wanted to do something with different kinds of weapons in asia. My second thought was to base the project around Japan, but I couldn't find any specific topics that had enough data or that interested me enough. In the end I came up with a concept that revolves around showing architectural models on a chart of Indonesia.
 
-###Concept in short:
+### Concept in short:
 
 Indonesian architecture throughout the years.
 A visualisation of Indonesia on which every prominent location is indicated with a certain architecture.
@@ -31,10 +31,8 @@ I started trying to gather the data I need with SPARQL. I have used SPARQL on on
 
 ## 17-10-19
 
-- I changed my SPARQL query to exactly get the data I want and to filter out some data I don't plan on using.
-
-- I implemented my SPARQL query in my code and I'm logging data in the browser.
-- I played around with my data and Svelte to render all pictures and titles in the browser.## 
+I implemented my SPARQL query in my code and I'm logging data in the browser. With the code Laurens provided.
+I played around with my data and Svelte to render all pictures and titles in the browser. I used the svelte each function to loop through all the house models in my fetched data and I display the title and image of each house model. I wrapped each house model section in a link in preparation for the detail pages.
 
 ## 18-10-19
 
@@ -45,7 +43,9 @@ I tried adding detail pages for each model but I don't know how to grab the data
 
 ## 28-10-19
 
-I continued work on finding a way to make the detail pages work for each house model. I made it so each model links to the detail page and adds their unique part of the URI to the URL. This allows me to then retrieve the unique part of the URI on the detail page, to then put in a SPARQL query to fetch data about that one house model. When you navigate to the detail page of a house model, the 
+I continued work on finding a way to make the detail pages work for each house model. I made it so each model links to the detail page and adds their unique part of the URI to the URL. This allows me to then retrieve the unique part of the URI on the detail page, to then put in a SPARQL query to fetch data about that one house model. When you navigate to the detail page of a house model, the query I need to fetch the data is logged in the console. The next step is to actually fetch the data when you navigate to a page.
 
 
 ## 29-10-19
+
+I started the day off with some major github struggles. I accidently pulled and old version from two weeks ago and overwrote my work. Luckily, I managed to revert to a commit from yesterday that I forgot to push to the remote branch, but was still on my local branch.

@@ -28,14 +28,21 @@ You can also easily loop through an array with each. In this case it loops throu
 
 ```
 {#each data as source, i}
-	<a href="details/{source.cho.value.slice(-6)}"><li>
+	<a href="details/{source.cho.value.slice(-6)}">
+            <li>
 		<h2>{source.modelNaam.value}</h2>
 		<img src={source.imageModel.value} alt={source.modelNaam.value}>
-		<svelte:component
-                this={source[i]}
-                bind:this={instances[i]}
-            />
-	</li></a>
-	{/each}
+	    </li>
+        </a>
+{/each}
+```
+
+You can easily pass data through to another component as a prop:
+
+```
+import Component from './components/Component.svelte'; 
+let list = [1, 2, 3];
+
+<Component data={list} />
 ```
 

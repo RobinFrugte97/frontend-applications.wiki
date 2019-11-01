@@ -85,4 +85,4 @@ I'm coming close to the deadline and I had not done anything about styling. I de
 
 ## 31-10-19
 
-I started today putting a lot of code in seperate components. I also tried deploying my app on Netlify, but I ran into some issues. Svelte Routing throws an error when I try to deploy it.
+I started today putting a lot of code in seperate components. I also tried deploying my app on Netlify, but I ran into some issues. Svelte Routing throws an error when I try to deploy it. I mainly spent this day on creating my detail page and splitting it up in different components.

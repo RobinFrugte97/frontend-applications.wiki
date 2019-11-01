@@ -82,3 +82,7 @@ This allows Svelte to render the data after the fetch is done.
 I'm coming close to the deadline and I had not done anything about styling. I decided to spend the end of the day on making my application somewhat presentable.
 
 ![](https://github.com/RobinFrugte97/frontend-applications/blob/master/src/Screenshot_14.png)
+
+## 31-10-19
+
+I started today putting a lot of code in seperate components. I also tried deploying my app on Netlify, but I ran into some issues. Svelte Routing throws an error when I try to deploy it.
